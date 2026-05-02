@@ -1,0 +1,224 @@
+/* ============================================================
+   RESUME PREVIEW PAGE STYLES
+   ============================================================ */
+
+.preview-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  display: flex;
+  flex-direction: column;
+}
+
+/* ===== TOP TOOLBAR ===== */
+.preview-toolbar {
+  background: white;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  padding: 12px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.toolbar-btn {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  font-size: 14px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.toolbar-btn.back {
+  background: #f1f5f9;
+  color: #475569;
+}
+
+.toolbar-btn.back:hover {
+  background: #e2e8f0;
+  transform: translateY(-1px);
+}
+
+.toolbar-btn.edit {
+  background: linear-gradient(135deg, #3b82f6, #2563eb);
+  color: white;
+}
+
+.toolbar-btn.edit:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(59, 130, 246, 0.4);
+}
+
+.toolbar-btn.save {
+  background: linear-gradient(135deg, #10b981, #059669);
+  color: white;
+}
+
+.toolbar-btn.save:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(16, 185, 129, 0.4);
+}
+
+.toolbar-btn.download {
+  background: linear-gradient(135deg, #8b5cf6, #7c3aed);
+  color: white;
+}
+
+.toolbar-btn.download:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(139, 92, 246, 0.4);
+}
+
+.toolbar-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #1e293b;
+  flex: 1;
+  text-align: center;
+}
+
+.toolbar-actions {
+  display: flex;
+  gap: 12px;
+}
+
+/* ===== PREVIEW CONTENT ===== */
+.preview-content {
+  flex: 1;
+  padding: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow-x: auto;
+  background: #f1f5f9;
+}
+
+/* ===== RESUME PAGE ===== */
+.resume-page {
+  background: white;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+  margin: 0 auto;
+  position: relative;
+  transition: box-shadow 0.3s ease;
+}
+
+.resume-page:hover {
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.25);
+}
+
+/* ===== LOADING STATE ===== */
+.loading {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  color: white;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+@media (max-width: 768px) {
+  .preview-toolbar {
+    padding: 12px 16px;
+    flex-direction: column;
+  }
+  
+  .toolbar-title {
+    order: -1;
+    width: 100%;
+    text-align: center;
+  }
+  
+  .toolbar-actions {
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+  
+  .toolbar-btn {
+    padding: 6px 12px;
+    font-size: 12px;
+  }
+  
+  .preview-content {
+    padding: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .toolbar-actions {
+    flex-direction: column;
+    width: 100%;
+  }
+  
+  .toolbar-btn {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+/* ===== PRINT STYLES ===== */
+@media print {
+  .preview-toolbar {
+    display: none !important;
+  }
+  
+  .preview-container {
+    background: white;
+  }
+  
+  .preview-content {
+    padding: 0 !important;
+    background: white;
+  }
+  
+  .resume-page {
+    box-shadow: none !important;
+    margin: 0 !important;
+  }
+}
+
+/* ===== ANIMATIONS ===== */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.resume-page {
+  animation: fadeIn 0.5s ease-out;
+}
+
+/* ===== SCROLLBAR STYLES ===== */
+.preview-content::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+.preview-content::-webkit-scrollbar-track {
+  background: #e2e8f0;
+  border-radius: 4px;
+}
+
+.preview-content::-webkit-scrollbar-thumb {
+  background: #94a3b8;
+  border-radius: 4px;
+}
+
+.preview-content::-webkit-scrollbar-thumb:hover {
+  background: #64748b;
+}

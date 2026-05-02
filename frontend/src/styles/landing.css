@@ -1,0 +1,173 @@
+.landing-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+}
+
+.landing-content {
+  max-width: 1200px;
+  width: 100%;
+}
+
+.landing-header {
+  text-align: center;
+  color: white;
+  margin-bottom: 60px;
+}
+
+.landing-header h1 {
+  font-size: 48px;
+  margin-bottom: 16px;
+}
+
+.landing-header p {
+  font-size: 18px;
+  opacity: 0.9;
+}
+
+.options-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 30px;
+  margin-bottom: 60px;
+}
+
+.option-card {
+  background: white;
+  border-radius: 20px;
+  padding: 30px;
+  text-align: center;
+  cursor: pointer;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.option-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+}
+
+.option-icon {
+  font-size: 64px;
+  margin-bottom: 20px;
+}
+
+.option-card h3 {
+  font-size: 24px;
+  margin-bottom: 12px;
+  color: #333;
+}
+
+.option-card p {
+  color: #666;
+  margin-bottom: 20px;
+}
+
+.feature-list {
+  text-align: left;
+  margin: 20px 0;
+  padding-left: 20px;
+  color: #555;
+}
+
+.feature-list li {
+  margin: 8px 0;
+  list-style: none;
+}
+
+.option-btn, .upload-btn {
+  display: inline-block;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+  border: none;
+  font-size: 16px;
+}
+
+.option-btn.primary {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+}
+
+.upload-btn {
+  background: #4CAF50;
+  color: white;
+  cursor: pointer;
+}
+
+.option-btn:hover, .upload-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.error-message {
+  color: #f44336;
+  margin-top: 12px;
+  font-size: 14px;
+}
+
+.recent-templates {
+  background: white;
+  border-radius: 20px;
+  padding: 30px;
+}
+
+.recent-templates h3 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #333;
+  font-size: 24px;
+}
+
+.steps-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+}
+
+.step-item {
+  text-align: center;
+}
+
+.step-number {
+  width: 50px;
+  height: 50px;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  font-weight: bold;
+  margin: 0 auto 16px;
+}
+
+.step-item h4 {
+  font-size: 18px;
+  margin-bottom: 8px;
+  color: #333;
+}
+
+.step-item p {
+  color: #666;
+  font-size: 14px;
+}
+
+@media (max-width: 768px) {
+  .options-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .landing-header h1 {
+    font-size: 32px;
+  }
+  
+  .steps-grid {
+    grid-template-columns: 1fr;
+  }
+}
